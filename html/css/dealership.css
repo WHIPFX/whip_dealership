@@ -1008,7 +1008,7 @@ svg { display: block; }
 .co-status[hidden] { display: none; }
 .co-status.bad { color: var(--ui-error); }
 
-/* ---- on a controller (dealership.js padPress, Josh 9 Oct 2026) ----
+/* ---- on a controller (dealership.js padPress) ----
    The hint line's buttons are whip's pictures of them. In checkout the pad moves the focus by script,
    which need not show :focus-visible, so on a pad plain :focus looks the same. */
 .hint .pad-g {
