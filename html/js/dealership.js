@@ -676,7 +676,7 @@ function padPress(cmd) {
     if (!$('dealer').classList.contains('open')) return;
     if (!$('checkout').hidden) { checkoutPad(cmd); return; }
     const view = state.query.trim() ? 'search' : state.view;
-    // The search bar is on the D-pad too (Josh, 9 Nov 2026: the D-pad could not reach it): ↑ from the top row
+    // The search bar is on the D-pad too (without this the D-pad could not reach it): ↑ from the top row
     // lights it, A on it types on whip's keyboard, ↓ or B go back to the list. Y still searches from anywhere.
     if (state.searchLit) {
         if (cmd === 'a') { nui('dealershipType', { value: state.query }); return; }
