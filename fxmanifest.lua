@@ -4,7 +4,7 @@ game 'gta5'
 name 'whip_dealership'
 author 'Whippy'
 description 'Example whip satellite — a vehicle dealership'
-version '1.1.0'
+version '1.1.1'
 
 -- an example of building on whip: it uses only public whip_core exports
 
